@@ -1,0 +1,20 @@
+- title: "BlendPO: Controlling Guidance Strength in Reinforcement Learning without Changing Guidance Content"
+  authors: [Myeongkyun Cho, Hyeonyu Kim, Minki Kang, Jaehyeong Jo, Sung Ju Hwang]
+  venue: "ICLR 2027"
+  url: "https://openreview.net/forum?id=KcuZahGSPv"
+  selected: true
+
+- title: "Do Spoken Language Models Hear Speech as They Read Text? Bridging Structural Gaps Between Speech and Text"
+  authors: [Hyeonyu Kim, Hwayeon Kim, Youngwon Choi, Myeongkyun Cho, Huu-Kim Nguyen]
+  venue: "Findings of EMNLP 2026"
+  url: "https://aclanthology.org/2026.findings-emnlp.2215/"
+
+- title: "Mine-JEPA: In-Domain Self-Supervised Learning for Mine-Like Object Classification in Side-Scan Sonar"
+  authors: [Taeyoun Kwon, Youngwon Choi, Hyeonyu Kim, Myeongkyun Cho, Junhyeok Choi, Moon Hwan Kim]
+  venue: "CVPR 2026 MaCVi Workshop (Oral)"
+  url: "https://arxiv.org/abs/2604.00383"
+
+- title: "Mosaic: Extremely Low-resolution RFID Vision for Visually-anonymized Action Recognition"
+  authors: [Seungwoo Shim, Hyeonho Shin, Myeongkyun Cho, Youngki Lee, Jinwoo Shin, Song Min Kim]
+  venue: "ACM/IEEE IPSN 2023"
+  url: "https://doi.org/10.1145/3583120.3586968"

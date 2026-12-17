@@ -1,0 +1,13 @@
+<header class="masthead">
+  <div class="masthead__inner-wrap">
+    <nav aria-label="Main">
+      <a class="home" href="{{ site.baseurl }}/"{% if page.url == '/' %} aria-current="page"{% endif %}>{{ site.title | escape }}</a>
+      {% for link in site.data.navigation.main %}
+      <a href="{{ site.baseurl }}{{ link.url }}"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+      {% endfor %}
+      <button id="appearance" type="button" aria-label="Toggle dark mode" title="Toggle dark mode" hidden>
+        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path fill="currentColor" d="M12 3a9 9 0 0 1 0 18Z"/></svg>
+      </button>
+    </nav>
+  </div>
+</header>

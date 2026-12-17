@@ -1,0 +1,21 @@
+title: Myeongkyun Cho
+url: "https://greenhestu.github.io"
+baseurl: ""
+description: "AI research and publications by Myeongkyun Cho."
+author:
+  name: Myeongkyun Cho
+  bio: AI Researcher
+  avatar: "https://avatars.githubusercontent.com/u/65747839?s=360&v=4"
+  location: "Seoul, South Korea"
+  email: "myeongkyuncho@kaist.ac.kr"
+  cv: "/assets/cv.pdf"
+  linkedin: "https://www.linkedin.com/in/myeongkyun-cho-60781421b/"
+  github: greenhestu
+  x: myeongkyuncho
+  openreview: "https://openreview.net/profile?id=~Myeongkyun_Cho1"
+  googlescholar: "https://scholar.google.com/citations?user=OtCC9A0AAAAJ"
+  orcid: "https://orcid.org/0009-0008-1353-7145"
+  # employer:
+include: ["_pages"]
+exclude: [README.md, LICENSE, Gemfile, Gemfile.lock, vendor]
+markdown: kramdown
