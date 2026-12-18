@@ -6,7 +6,7 @@ permalink: /
 
 I'm a Senior Researcher at [Maum.AI](https://maum.ai) and an incoming M.S. student at KAIST AI, where I will join the [MLAI Lab](https://www.mlai-kaist.com) in March 2027, advised by Prof. Sung Ju Hwang. Previously, I received my B.S. in Electrical Engineering from KAIST, with a double major in Computer Science and a minor in Mathematical Sciences.
 
-I'm interested in reinforcement learning, agentic AI, and embodied AI, with a focus on how AI systems can learn when reward signals are sparse. Reinforcement learning has shown strong results in domains with verifiable rewards, such as math and code, but it remains challenging under **sparse rewards** and in **open-ended tasks**, where no verifier is available. To this end, I study exploration and exploitation at higher levels of abstraction, such as strategies and skills, rather than tokens or low-level actions.
+I'm interested in reinforcement learning, agentic AI, and embodied AI, with a focus on how AI systems can learn when reward signals are sparse. To this end, I study exploration and exploitation at higher levels of abstraction, such as strategies and skills, rather than tokens or low-level actions.
 
 <h2 class="updates-title">Updates</h2>
 
