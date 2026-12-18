@@ -38,6 +38,13 @@
       sync();
       try { localStorage.setItem('theme', root.dataset.theme); } catch {}
     });
+    const updates = document.querySelector('.updates');
+    const third = updates?.children[2];
+    if (third) {
+      const clip = () => { updates.style.maxHeight = third.offsetTop - updates.offsetTop + third.offsetHeight / 2 + 'px'; };
+      clip();
+      addEventListener('resize', clip);
+    }
   </script>
 </body>
 </html>

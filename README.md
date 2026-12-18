@@ -1,12 +1,11 @@
 # greenhestu.github.io
 
-Personal website built with Jekyll and a trimmed [Academic Pages](https://github.com/academicpages/academicpages.github.io/tree/c433dbd4f9f8295b9c010e33d764699220abf83b) theme. The stylesheet in assets/academicpages.css is compiled from the default light and dark themes at that revision. The layout, masthead and profile are adapted for two links and a single research essay. See LICENSE.
+Personal website built with Jekyll and a trimmed [Academic Pages](https://github.com/academicpages/academicpages.github.io/tree/c433dbd4f9f8295b9c010e33d764699220abf83b) theme. The stylesheet in assets/academicpages.css is compiled from the default light and dark themes at that revision. The layout, masthead and profile are adapted for a short landing page and a publication list. See LICENSE.
 
 - Edit _config.yml for the site title, name, photo, affiliation and contact links.
 - Edit _pages/about.md for the landing page.
-- Edit _pages/research.md for the essay. Keep the front matter at the top.
 - Replace `assets/cv.pdf` to update both the profile and the About Me CV links.
-- Edit `_data/publications.yml` to update papers in display order. Set `selected: true` to feature a paper on the home page.
+- Edit `_data/publications.yml` to update papers in display order. Set `selected: true` to feature a paper on the home page. Add `Label: URL` pairs under `links` to show them after the venue. The title links to the first one.
 - Edit _data/navigation.yml to change the header links. The name always links to the home page.
 - Put visual overrides in assets/site.css.
 

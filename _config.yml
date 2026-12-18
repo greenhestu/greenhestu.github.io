@@ -4,8 +4,8 @@ baseurl: ""
 description: "AI research and publications by Myeongkyun Cho."
 author:
   name: Myeongkyun Cho
-  bio: AI Researcher
-  avatar: "https://avatars.githubusercontent.com/u/65747839?s=360&v=4"
+  bio: Senior Researcher at Maum.AI
+  avatar: "/assets/profile.jpg"
   location: "Seoul, South Korea"
   email: "myeongkyuncho@kaist.ac.kr"
   cv: "/assets/cv.pdf"
